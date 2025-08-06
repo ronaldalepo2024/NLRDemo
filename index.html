@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Widget with Background</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    html, body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      min-height: 100vh;
+      min-width: 100vw;
+      background: url('https://static.wixstatic.com/media/efc2b1_a7090cd065de4f81a7d0c5f2bbba32e4~mv2.jpg') no-repeat center center fixed;
+      background-size: cover;
+      /* Overlay for contrast (optional, remove if not needed) */
+      /* position: relative; */
+      /* z-index: 1; */
+    }
+    /* Ensure the widget is always visible and above the background */
+    #widget-container {
+      position: relative;
+      z-index: 10;
+    }
+  </style>
+</head>
+<body>
+  <div id="widget-container">
+    <script src="https://app.fifthelement.ai/widget/min-widget.js"
+      data-id="new-level-radio-hospitality-agent"
+      data-domain="https://app.fifthelement.ai">
+    </script>
+  </div>
+</body>
+</html>
